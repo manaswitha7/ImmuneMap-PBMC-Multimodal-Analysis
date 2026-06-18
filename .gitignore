@@ -1,0 +1,31 @@
+# Large datasets
+*.h5
+*.h5ad
+*.loom
+*.mtx
+*.gz
+*.tar
+*.tar.gz
+
+# Seurat objects
+*.rds
+*.RDS
+
+# HTML outputs
+*.html
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# OS
+.DS_Store
+Thumbs.db
