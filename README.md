@@ -202,7 +202,7 @@ README.md                 # Project documentation
 
 ## Author
 
-Manaswitha
+K Manaswitha Chowdary
 
 M.Sc. Bioinformatics
 
